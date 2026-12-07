@@ -1,185 +1,122 @@
-# Schweizer Kündigungsfristen & Abo-Verzeichnis (offene Datenbank)
+# Schweizer Kündigungsfristen-Verzeichnis (offene Daten)
 
-Strukturierte Übersicht der Kündigungsfristen, Mindestlaufzeiten und zulässigen Kündigungswege wichtiger Schweizer Anbieter (Telekom, Fitness, ÖV, Krankenversicherung).
+Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von **139 Schweizer Anbietern** in 14 Branchen. Jede Angabe ist auf der Website oder in den AGB des Anbieters geprüft und mit Link zur Quelle und Prüfdatum versehen.
 
-> **Stand der Prüfung:** 1. November 2026
-> **Transparenzhinweis:** Diese Übersicht wird von [AboQuit.ch](https://www.aboquit.ch/) gepflegt, einem Schweizer Kündigungsservice. Die Daten stammen aus öffentlichen Quellen (siehe unten) und sind für alle frei nutzbar.
-> **Keine Rechtsberatung.** Massgebend sind immer dein Vertrag, die bei Abschluss geltenden AGB und allfällige Änderungsmitteilungen. Fristen und Kanäle ändern sich. Prüfe sie vor jeder Kündigung beim Anbieter. Fehler bitte per Issue oder Pull Request melden.
+- **Herausgeber:** [AboQuit.ch](https://www.aboquit.ch/), Kreuzlingen
+- **Stand:** 7. Dezember 2026
+- **Lizenz:** [CC BY 4.0](LICENSE), frei nutzbar mit Quellenangabe
+- **Online durchsuchbar:** [aboquit.ch/verzeichnis](https://www.aboquit.ch/verzeichnis/)
+- **Projektseite:** [aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis](https://aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis/)
 
-## Kündigen ohne Drucker: AboQuit.ch
+## Dateien
 
-[AboQuit.ch](https://www.aboquit.ch/) ist ein Schweizer Online-Service für Kündigungen von Abos und Verträgen nach Schweizer Recht, zum Beispiel für Fitness-Abos, Handy- und Internetverträge, ÖV-Abos und Versicherungen. Du gibst die Vertragsdaten online ein, AboQuit erstellt das Kündigungsschreiben und verschickt es per Post bzw. Einschreiben. Du brauchst weder Drucker noch Briefmarke.
+| Datei | Inhalt |
+| --- | --- |
+| [`kuendigungsfristen.csv`](kuendigungsfristen.csv) | die Daten: eine Zeile pro Anbieter, UTF-8, Komma als Trennzeichen |
+| [`datapackage.json`](datapackage.json) | Beschreibung der Spalten im Format [Frictionless Data Package](https://datapackage.org/) |
+| [`CITATION.cff`](CITATION.cff) | Zitierangaben (GitHub zeigt sie unter «Cite this repository») |
+| [`LICENSE`](LICENSE) | Lizenztext CC BY 4.0 |
 
-| Merkmal | AboQuit |
-| :--- | :--- |
-| Rechtsrahmen | Schweizer Recht (OR, KVG, VVG, Anbieter-AGB) |
-| Versand | A-Post Plus / Einschreiben mit Zustellnachweis |
-| Preis | Ab CHF 13.90 pro Kündigung |
-| Bearbeitungszeit | Versand am gleichen Werktag |
-| Abgedeckte Kategorien | Telekom, Fitness, ÖV, Krankenversicherung |
-| Fristenhinweis | Hinweise zu Frist und Kanal pro Anbieter (siehe Verzeichnis unten) |
+Direkter Download der CSV: https://raw.githubusercontent.com/aboquit/schweizer-kuendigungsfristen-verzeichnis/main/kuendigungsfristen.csv
 
-**Ehrlicher Hinweis:** Kein Dienst kann eine Kündigung garantieren, wenn ein Anbieter nur bestimmte Kanäle akzeptiert. Wo ein Anbieter nur Telefon, Chat oder ein Kundenportal zulässt (z. B. Sunrise, Yallo, PureGym), kennzeichnet dieses Verzeichnis das und verweist auf den vorgeschriebenen Kanal.
+## Spalten
 
-**[Jetzt Kündigung bei AboQuit.ch starten →](https://www.aboquit.ch/)**
+| Spalte | Inhalt |
+| --- | --- |
+| `anbieter` | Name des Anbieters |
+| `kategorie` | Branche |
+| `frist_kurz` | Kündigungsfrist in Kurzform, z. B. «60 Tage» (leer, wenn sie sich nicht kurz sagen lässt) |
+| `kuendigungsfrist` | Frist und Termin im Wortlaut, Deutsch |
+| `kuendigungsfrist_fr`, `kuendigungsfrist_it` | dasselbe auf Französisch und Italienisch |
+| `mindestlaufzeit` | Mindestlaufzeit, falls der Anbieter eine nennt |
+| `kuendigung_per_brief` | `ja`: Kündigung per Brief möglich · `nein`: der Anbieter verlangt einen anderen Weg (Telefon, Chat oder Online-Konto) · `keine Kündigung nötig`: der Vertrag läuft von selbst aus |
+| `besonderheiten` | weitere Regeln des Anbieters, getrennt durch « \| » |
+| `kuendigungsadresse` | Postadresse für die Kündigung |
+| `quelle` | Seite des Anbieters, auf der die Angaben geprüft wurden |
+| `geprueft_am` | Datum der Prüfung (JJJJ-MM-TT) |
+| `aboquit_seite` | Seite des Anbieters auf aboquit.ch |
 
-## Wichtig vorab: Nicht jeder Anbieter akzeptiert Brief oder Einschreiben
+## Auszug
 
-Einige Anbieter schreiben in ihren AGB oder Factsheets einen bestimmten Kündigungskanal vor. Ein vereinbarter Kanal oder eine vereinbarte Form gilt im Zweifel als Gültigkeitsvoraussetzung (Art. 16 OR). Ob solche Klauseln im Einzelfall zulässig sind, ist teils umstritten (siehe Sunrise). Nutze deshalb zuerst den vom Anbieter genannten Kanal und sichere dir einen Nachweis (Chat-Protokoll, Bestätigungs-SMS oder -Mail).
+| Anbieter | Branche | Frist | Per Brief |
+| --- | --- | --- | --- |
+| [Swisscom](https://www.aboquit.ch/anbieter/swisscom/) | Telekom & Internet | 60 Tage | ja |
+| [Sunrise](https://www.aboquit.ch/anbieter/sunrise/) | Telekom & Internet | 60 Tage | nein, anderer Weg |
+| [Salt](https://www.aboquit.ch/anbieter/salt/) | Telekom & Internet | 60 Tage | ja |
+| [Yallo](https://www.aboquit.ch/anbieter/yallo/) | Telekom & Internet | 2 Monate | nein, anderer Weg |
+| [SBB GA](https://www.aboquit.ch/anbieter/sbb-ga/) | Transport & Clubs | 1 Monat | ja |
+| [SBB Halbtax](https://www.aboquit.ch/anbieter/sbb-halbtax/) | Transport & Clubs | 1 Monat | ja |
+| [Helsana](https://www.aboquit.ch/anbieter/helsana/) | Krankenkassen | Grundversicherung: Eingang bis letzter Arbeitstag im November · Zusatz: Eingang bis letzter Arbeitstag im September | ja |
+| [CSS](https://www.aboquit.ch/anbieter/css/) | Krankenkassen | Grundversicherung: Eingang bis letzter Arbeitstag im November · Zusatz: Eingang bis letzter Arbeitstag im September | ja |
+| [Swica](https://www.aboquit.ch/anbieter/swica/) | Krankenkassen | Grundversicherung: Eingang bis letzter Arbeitstag im November, 17 Uhr · Zusatz: Eingang bis letzter Arbeitstag im September, 17 Uhr | ja |
+| [AXA](https://www.aboquit.ch/anbieter/axa/) | Versicherungen | 3 Monate | ja |
+| [TCS](https://www.aboquit.ch/anbieter/tcs/) | Transport & Clubs | 3 Monate | ja |
+| [ACTIV FITNESS](https://www.aboquit.ch/anbieter/activ-fitness/) | Fitness | 2 Monate | ja |
+| [PureGym](https://www.aboquit.ch/anbieter/puregym/) | Fitness | 10 Tage | nein, anderer Weg |
+| [Beobachter](https://www.aboquit.ch/anbieter/beobachter/) | Medien & Zeitschriften | Auf Laufzeitende | ja |
 
-## Übersichtstabelle
+Alle 139 Anbieter stehen in der CSV-Datei. 12 von ihnen nehmen keine Kündigung per Brief an, bei 3 ist keine Kündigung nötig.
 
-Legende zur Spalte „Brief/Einschreiben“: ✅ Brief/E-Mail laut Anbieter ausdrücklich zulässig · ⚠️ nicht ausdrücklich geregelt oder unklar, Kanal vorab prüfen · ❌ laut Anbieter Brief/E-Mail nicht gültig
+## Anbieter pro Branche
 
-| Anbieter | Kategorie | Kündigungsfrist | Mindestlaufzeit / Verlängerung | Kündigungskanal laut Anbieter | Brief/Einschreiben | Mit AboQuit |
-| :--- | :--- | :--- | :--- | :--- | :---: | :--- |
-| **Swisscom** | Mobile, Internet, TV | 60 Tage vor gewünschtem Vertragsende (Moneyland: 2 Monate auf Monatsende) | meist 12 Monate, mit Gerät bis 24 Monate; danach unbefristet | My Swisscom, Rückruf/Telefon | ⚠️ | Kanal vorab prüfen |
-| **Sunrise** | Mobile, Internet, TV | 60 Tage auf Ende Mindestlaufzeit, danach 60 Tage auf Monatsende | je nach Abo 12 Monate oder keine | nur Telefon oder Chat | ❌ | Nur Telefon/Chat gültig |
-| **Salt** | Mobile, Internet | 30 Tage (bei 1-Monats-Mindestlaufzeit), sonst 60 Tage | meist 12 oder 24 Monate | schriftlich oder telefonisch (Praxis umstritten) | ⚠️ | Kanal vorab prüfen |
-| **Wingo** | Mobile | 2 Monate auf Monatsende | meist keine | Kundenkonto/Hotline prüfen | ⚠️ | Kanal vorab prüfen |
-| **Yallo** | Mobile, Internet | 2 Monate auf Monatsende | meist keine, selten 12/24 Monate | Telefon oder Chat | ❌ | Nur Telefon/Chat gültig |
-| **Activ Fitness** | Fitness | 2 Monate auf Ende der Vertragsdauer (nur Monatszahler) | Monatszahler: automatische Verlängerung um die gleiche Dauer; Vorauszahler: läuft aus | schriftlich per Brief oder E-Mail | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
-| **PureGym** (ehem. Basefit) | Fitness | mind. 10 Tage vor Ablauf der Mitgliedschaft | automatische Verlängerung um die gleiche Dauer; bei Mindestdauer Kündigung zum Monatsende, in dem sie abläuft | **nur** Online-Mitgliederbereich | ❌ | Nur Online-Mitgliederbereich |
-| **Update Fitness** | Fitness | 4 Wochen vor Vertragsablauf | 12 Monate, Verlängerung jeweils um 12 Monate | schriftlich, am Hauptstandort; Online-Formular vorhanden | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
-| **SBB GA** | ÖV | 1 Abomonat auf Ende jedes Abomonats (nach Mindestdauer) | Mindestdauer 6 Monate, danach unbefristet | mündlich, schriftlich oder swisspass.ch | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
-| **SBB Halbtax** | ÖV | spätestens 1 Monat vor der jährlichen Verlängerung | automatische Verlängerung um 1 Jahr | swisspass.ch, Verkaufsstelle, Contact Center | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
-| **Grundversicherung (KVG)** | Krankenkasse | Eingang bis **30. November** (für Wechsel per 1.1.) | jährlich wechselbar | schriftlich (Einschreiben empfohlen); oft auch digital | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
-| **Zusatzversicherung (VVG)** | Krankenkasse | meist 3 Monate auf Ende Kalenderjahr (Eingang bis 30. September) | meist 1 Jahr, teils 3 Jahre (max. 3 Jahre nach Art. 35a VVG) | schriftlich (Einschreiben empfohlen) | ✅ | [Jetzt kündigen](https://www.aboquit.ch/) |
+| Branche | Anbieter |
+| --- | --- |
+| Fitness | 8 |
+| Krankenkassen | 15 |
+| Versicherungen | 16 |
+| Transport & Clubs | 8 |
+| Telekom & Internet | 13 |
+| Streaming, TV & Digital | 5 |
+| Medien & Zeitschriften | 10 |
+| Banken | 12 |
+| Strom, Gas & Wasser | 13 |
+| Kreditkarten | 5 |
+| Spenden & Hilfswerke | 18 |
+| Vereine & Verbände | 6 |
+| Online-Dienste | 1 |
+| Versandhandel & Kundenkarten | 9 |
 
-> **Aktuell:** Für den Krankenkassenwechsel per 1. Januar 2027 muss die Kündigung der Grundversicherung bis **Montag, 30. November 2026** bei der Kasse eintreffen. Mit Einschreiben rechtzeitig versenden: [Grundversicherung jetzt kündigen](https://www.aboquit.ch/).
+## Rechtlicher Rahmen in der Schweiz
 
-## Rechtlicher Rahmen (Schweiz)
+- **Form:** Grundsätzlich ist eine Kündigung an keine Form gebunden (Art. 11 OR). Haben die Parteien eine Form vereinbart, etwa «schriftlich», gilt diese im Zweifel als Voraussetzung für die Gültigkeit (Art. 16 OR). Schriftlich heisst mit eigenhändiger Unterschrift (Art. 13 f. OR). Eine E-Mail genügt nur, wenn der Anbieter sie akzeptiert.
+- **Zugang statt Poststempel:** Eine Kündigung wirkt erst, wenn sie beim Anbieter eingetroffen ist. Der Poststempel zählt nicht, ausser der Vertrag sagt etwas anderes. Den Zugang muss im Streitfall beweisen, wer kündigt.
+- **Vorgeschriebener Kanal:** Einige Anbieter lassen nur Telefon, Chat oder das Online-Konto zu (Spalte `kuendigung_per_brief` = `nein`). Ob solche Klauseln gegenüber Konsumenten gültig sind (Art. 8 UWG), ist umstritten. Sicher ist, den Kanal des Anbieters zu nutzen und einen Nachweis aufzubewahren.
+- **Grundversicherung:** Nach der Mitteilung der neuen Prämie kann man mit einem Monat Frist auf Ende Jahr wechseln; die Kündigung muss also bis Ende November bei der Kasse eintreffen (Art. 7 Abs. 2 KVG, genauer Termin je Kasse in der CSV). Wer mit Prämien oder Kostenbeteiligungen im Rückstand ist, kann erst wechseln, wenn alles bezahlt ist (Art. 64a Abs. 6 KVG).
+- **Zusatzversicherung:** Frist und Termin legt der Vertrag fest. Auf das Ende des dritten Versicherungsjahres ist jeder Vertrag mit 3 Monaten Frist kündbar, auch wenn er länger läuft (Art. 35a VVG).
+- **Widerruf:** 14 Tage Widerrufsrecht gibt es nur bei Verträgen über CHF 100, die an der Haustür, am Telefon oder ähnlich zustande kamen, nicht bei Versicherungen (Art. 40a ff. OR). Für online abgeschlossene Verträge gibt es kein gesetzliches Widerrufsrecht.
 
-- **Rechtsgrundlagen je Kategorie:** Telekom und Fitness richten sich nach Vertrag und AGB (OR, Dauerschuldverhältnis). Die Grundversicherung richtet sich nach KVG/KVV, die Zusatzversicherung nach VVG. Für GA und Halbtax gelten die Tarife des ÖV und die SBB-AGB. Das deutsche und EU-Recht gelten nicht, es gibt in der Schweiz zum Beispiel keinen gesetzlichen Kündigungsbutton.
-- **Form:** Der Grundsatz ist Formfreiheit (Art. 11 OR). Haben die Parteien eine Form vereinbart (z. B. „schriftlich“), gilt diese im Zweifel als Gültigkeitsvoraussetzung (Art. 16 OR). Eine Schriftform-Vorgabe (Art. 13 OR) verlangt grundsätzlich eine eigenhändige Unterschrift. Eine einfache E-Mail genügt nur, wenn der Anbieter sie akzeptiert.
-- **Zugang statt Poststempel:** Eine Kündigung ist empfangsbedürftig. Sie muss innerhalb der Frist beim Anbieter eintreffen, es sei denn, der Vertrag sieht ausdrücklich etwas anderes vor. Im Streitfall musst du den Zugang beweisen. Bei Einschreiben mit Abholungseinladung kann der Zugangszeitpunkt strittig sein, plane deshalb Puffer ein.
-- **Kündigungsklauseln in AGB:** Klauseln, die einen Kanal vorschreiben, können unzulässig sein, wenn sie ungewöhnlich sind oder zu einem erheblichen Missverhältnis führen (UWG Art. 8, Ungewöhnlichkeitsregel). Ein Rechtsprofessor (Uni Fribourg) hielt die Sunrise-Klausel 2019 für ungültig, sicher ist das aber nicht.
-- **Preiserhöhungen:** Es gibt kein generelles gesetzliches Sonderkündigungsrecht. Ein Sonderkündigungsrecht ergibt sich nur aus den AGB, mit kurzen Fristen (Salt: 30 Tage ab Mitteilung). Bei der Grundversicherung gilt bei unterjähriger Prämienanpassung 1 Monat Kündigungsfrist (Art. 7 Abs. 2 KVG).
-- **Widerrufsrecht:** Ein 14-tägiges Widerrufsrecht gilt nach Art. 40a ff. OR bei Haustür-, Telefon- und ähnlichen Geschäften über CHF 100, nicht aber bei Versicherungsverträgen. Für rein online abgeschlossene Verträge gibt es kein gesetzliches Widerrufsrecht. Der Widerruf ist formfrei, du musst ihn aber beweisen können.
-- **Vorzeitige Auflösung:** Anbieter verrechnen meist die Restgebühren bis zum Ende der Mindestlaufzeit. Bei Swisscom können es je nach Abo bis zu CHF 4'800 sein. Bei Streit hilft die Schlichtungsstelle [Ombudscom](https://ombudscom.ch/).
-- **Todesfall:** Alle untersuchten Telekom-Anbieter erlauben die sofortige Kündigung ohne Gebühr.
+## Checkliste
 
-## Details je Anbieter
+1. Frist, Termin und Mindestlaufzeit im Vertrag oder in dieser Liste nachsehen.
+2. Prüfen, ob der Anbieter Briefe annimmt (Spalte `kuendigung_per_brief`).
+3. So früh verschicken, dass die Kündigung vor Fristende ankommt. Bei Einschreiben einige Tage Puffer einplanen.
+4. Kunden- oder Vertragsnummer, gewünschtes Enddatum und Unterschrift angeben.
+5. Eine Bestätigung mit Enddatum verlangen und aufbewahren.
 
-### Swisscom
-- Kündigung muss mind. 60 Tage vor dem gewünschten Vertragsende eintreffen. Mindestdauer meist 12 Monate, mit vergünstigtem Gerät bis 24 Monate.
-- Vorzeitig oder ausserhalb der Frist: Restmonatsgebühren.
-- Die Hilfeseite verweist auf Rückruf/Telefon bzw. „Vertrag übergeben“ in My Swisscom und nennt keine Pflicht zur Schriftform.
-- Pausieren (2–12 Monate, einmalig CHF 25) verlängert die Mindestdauer um die Pausenzeit.
-- Wegzug ins Ausland: Formular mit Abmeldebestätigung der Gemeinde. Gebühren fallen je nach Mindestdauer und Promotion an.
+## Fehler melden
 
-### Sunrise
-- 60 Tage auf Ende der Mindestlaufzeit, danach 60 Tage auf jedes Monatsende.
-- Laut Factsheets nur telefonisch oder per Chat. „Kündigungen per Brief oder E-Mail sind nicht gültig.“ Bei Nummernportierung gilt laut Factsheet eine Sonderregel.
-- Die Konsumentenschutz-Stiftung kritisierte das 2018. SRF-Experten sahen 2019 eine schriftliche Kündigung trotzdem als gültig. Die Rechtslage ist umstritten.
-- Nach einer Kündigung wegen Preiserhöhung kann Sunrise bis 14 Tage später ein Gegenangebot machen.
+Stimmt eine Angabe nicht mehr? Bitte ein [Issue eröffnen](https://github.com/aboquit/schweizer-kuendigungsfristen-verzeichnis/issues/new) oder an info@aboquit.ch schreiben, am besten mit Link zur aktuellen Seite des Anbieters.
 
-### Salt
-- 30 Tage bei Verträgen mit 1-Monats-Mindestlaufzeit, sonst 60 Tage.
-- Vorzeitige Auflösung: Restgebühren oder Pauschale (SIM-Only meist CHF 199.95).
-- Ältere AGB-Fassungen nennen „schriftlich oder telefonisch“. SRF berichtete 2021 über einen Fall, in dem Salt einen Kündigungsbrief nicht akzeptierte. Kläre den Kanal vorab.
-- Wird im Telefongespräch statt Kündigung ein neues Abo abgeschlossen, besteht 14 Tage Widerrufsrecht (Art. 40a ff. OR).
+Die Angaben sind sorgfältig geprüft, aber ohne Gewähr, und ersetzen keine Rechtsberatung. Massgebend sind Ihr Vertrag und die AGB des Anbieters. Anbieter ändern ihre Bedingungen; das Prüfdatum steht in jeder Zeile.
 
-### Wingo / Yallo
-- Wingo (Swisscom-Marke): 2 Monate auf Monatsende, meist keine Mindestlaufzeit. Die „Besonderen Bedingungen Mobilfunk“ (Stand 8/2025) erlauben die gebührenfreie vorzeitige Kündigung bei dauerhaft fehlendem Empfang, Wegzug ins Ausland (mit amtlichem Dokument, ohne Verbilligung in den letzten 6 Monaten) und Todesfall.
-- Yallo (Sunrise-Marke): 2 Monate auf Monatsende, meist keine Mindestlaufzeit. Laut Yallo-Factsheet (z. B. Home) nur telefonisch oder per Chat, „Brief oder E-Mail nicht gültig“. Für Mobile-Abos im Kundenportal prüfen.
+## Lizenz und Quellenangabe
 
-### Activ Fitness (movemi AG, AGB Stand 01.01.2026)
-- Monatszahler: automatische Verlängerung um die gleiche Vertragsdauer. Kündigung 2 Monate auf Ende der Vertragsdauer, schriftlich per Brief oder E-Mail (laut FAQ an debi@activfitness.ch).
-- Vorauszahler: läuft automatisch aus, es kommt eine Erneuerungsofferte per E-Mail.
-- movemi weist 3 Monate vor Vertragsende schriftlich auf Frist und Verlängerung hin.
-- Vorzeitiger Rücktritt nur in Härtefällen (länger dauernde Krankheit, Unfall, Wegzug über 30 km) und ohne Anspruch. Gestaffelte Erstattung, z. B. beim 12-Monats-Vertrag 50 % im 1. Monat bis 10 % im 6. Monat, danach keine.
-- ACTIV FITNESS Ticino SA hat eigene AGB (E-Mail an debi@activfitnessticino.ch, 2 Monate).
-- [Activ Fitness jetzt kündigen](https://www.aboquit.ch/)
+Die Daten stehen unter der Lizenz [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de). Sie dürfen sie kopieren, verändern und auch kommerziell nutzen, wenn Sie die Quelle nennen und angeben, ob Sie etwas verändert haben.
 
-### PureGym (ehem. Basefit)
-- Verträge verlängern sich automatisch, wenn nicht mind. 10 Tage vor Ablauf **ausschliesslich über den Online-Mitgliederbereich** gekündigt wird (AGB Ziff. 6.1). Den Nachweis trägt das Mitglied.
-- Mit Mindestlaufzeit: Kündigung zum Ende des Monats, in dem die Mindestdauer abläuft.
-- Preiserhöhungen gelten bei Verlängerung, wenn sie mind. 30 Tage vor Beginn der Kündigungsfrist mitgeteilt wurden.
-- Drittseiten nennen teils andere Fristen (z. B. 3 Monate). Massgebend sind AGB und Vertragsunterlagen.
+Quellenangabe als Text:
 
-### Update Fitness
-- 12 Monate Laufzeit, Verlängerung um jeweils 12 Monate, wenn nicht 4 Wochen vor Vertragsablauf schriftlich gekündigt wird. Vertragsbeginn ist der Trainingsstart (Ziff. 16).
-- Kündigung am Standort mit den meisten Trainingseinheiten (Ziff. 15). Es gibt ein Online-Kündigungsformular mit Bestätigung per E-Mail.
-- Pausierung nur im Einvernehmen (Dauererkrankung, Militärdienst, Härtefälle). Der Vertrag verlängert sich um die Pause.
-- Preiserhöhung bis max. 10 % mit 1 Monat Vorankündigung.
-- [Update Fitness jetzt kündigen](https://www.aboquit.ch/)
+> Quelle: AboQuit.ch – Schweizer Kündigungsfristen-Verzeichnis, https://www.aboquit.ch/verzeichnis/, CC BY 4.0
 
-### SBB
-- **GA:** Mindestvertragsdauer 6 Monate ab erstem Gültigkeitstag, danach 1 Abomonat Kündigungsfrist auf das Ende jedes Abomonats. Kündigung mündlich, schriftlich oder über swisspass.ch. Rückerstattung bei vorzeitiger Kündigung (Jahreszahlung): 9 % pro benutztem Monat Abzug plus Gebühr, bei monatlicher Zahlung keine. Bei nachteiliger Tarifänderung kann bis zum Inkrafttreten gekündigt werden.
-- **Halbtax:** automatische Verlängerung, Kündigung spätestens 1 Monat vor der jährlichen Verlängerung. Die Rechnung kommt 2 Monate vorher. Kündigung über swisspass.ch, Verkaufsstelle oder Contact Center.
-- [GA/Halbtax jetzt kündigen](https://www.aboquit.ch/)
+Quellenangabe für Websites (HTML):
 
-### Grundversicherung (KVG)
-- Wechsel per 1. Januar: Die Kündigung muss bis 30. November bei der bisherigen Kasse eintreffen (fällt der 30.11. auf ein Wochenende, gilt der letzte Arbeitstag). **2026: Montag, 30. November.** Der Poststempel zählt nicht.
-- Zusätzlich beim Standardmodell mit ordentlicher Franchise (CHF 300, Kinder: ohne Franchise) laut Helsana Kündigung per 30. Juni mit 3 Monaten Frist (Eingang bis letzter Arbeitstag im März). Details je Kasse prüfen.
-- Die Kündigung ist wirkungslos, wenn bis 30. November eine Mahnung für offene Prämien, Kostenbeteiligungen oder Verzugszinsen vorliegt (Art. 64a Abs. 6 KVG, Art. 105l KVV).
-- Melde dich gleichzeitig bei der neuen Kasse an. Die alte Kasse entlässt dich nur gegen eine Aufnahmebestätigung der neuen.
-- Die Kasse muss die neue Prämie bis 31. Oktober mitteilen, sonst verlängert sich die Kündigungsfrist.
-- Die Kasse darf die Zusatzversicherung nicht kündigen, wenn du die Grundversicherung wechselst (Art. 7 Abs. 7 KVG).
-- [Grundversicherung per Einschreiben kündigen](https://www.aboquit.ch/)
+```html
+Quelle: <a href="https://www.aboquit.ch/verzeichnis/">AboQuit.ch – Schweizer Kündigungsfristen-Verzeichnis</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>
+```
 
-### Zusatzversicherung (VVG)
-- Die Kündigungsfrist legt der Versicherer fest, meist 3 Monate auf Ende Kalenderjahr (Eingang bis 30. September). Die Frist muss für beide Seiten gleich sein.
-- Mindestdauer meist 1 Jahr, teils 3 Jahre (z. B. Assura, Groupe Mutuel, Sodalis). Spätestens nach dem dritten Jahr ist der Vertrag kündbar (Art. 35a VVG).
-- Kündige die alte Zusatzversicherung erst nach der Zusage für die neue, weil Kassen Anträge in der Zusatzversicherung ablehnen dürfen.
-- Nach einem Schadenfall kann nur die versicherte Person kündigen.
-- [Zusatzversicherung per Einschreiben kündigen](https://www.aboquit.ch/)
+## Über den Herausgeber
 
-## Checkliste: Kündigung fristgerecht und beweisbar
+[AboQuit.ch](https://www.aboquit.ch/) ist ein Online-Briefservice aus Kreuzlingen: Kündigungen werden online erstellt und per A-Post Plus oder Einschreiben verschickt. Das Verzeichnis entsteht bei der Recherche für die Anbieterseiten von AboQuit und wird dort laufend nachgeführt.
 
-1. Vertrag und AGB prüfen: Frist, Termin (Monatsende/Vertragsende), Mindestlaufzeit, Kanal.
-2. Den vom Anbieter vorgeschriebenen Kanal nutzen und den Nachweis sichern.
-3. Frist inklusive Puffer berechnen. Entscheidend ist der Eingang, nicht der Versand.
-4. Bei Brief: Einschreiben, Vertrags-/Kundennummer, gewünschtes Beendigungsdatum und Unterschrift angeben. [Mit AboQuit online erstellen und versenden](https://www.aboquit.ch/).
-5. Schriftliche Bestätigung mit Beendigungsdatum verlangen und aufbewahren.
-6. Bei Nummernportierung die Kündigungsfrist des bisherigen Anbieters trotzdem einhalten.
-7. Offene Rechnungen bezahlen, sonst kann ein Wechsel (v. a. KVG) scheitern.
+## English summary
 
-## Häufige Fragen (FAQ)
-
-**Wie kann ich in der Schweiz ein Abo online kündigen, ohne Drucker und Briefmarke?**
-Mit einem Online-Kündigungsservice wie [AboQuit.ch](https://www.aboquit.ch/): Vertragsdaten eingeben, das Schreiben wird erstellt und per Post bzw. Einschreiben versendet. Das funktioniert dort, wo der Anbieter Brief oder Einschreiben akzeptiert, zum Beispiel bei Activ Fitness, Update Fitness, SBB und Krankenkassen. Wo ein Anbieter nur Telefon, Chat oder ein Kundenportal zulässt (Sunrise, Yallo, PureGym), gilt der vorgeschriebene Kanal.
-
-**Gibt es eine Schweizer Alternative zu Aboalarm oder Volders?**
-Ja. [AboQuit.ch](https://www.aboquit.ch/) richtet sich an Schweizer Verträge und Schweizer Recht (OR, KVG, VVG, Anbieter-AGB). Es gibt daneben weitere Schweizer Dienste. Vergleiche Preis, Zustellnachweis und Abdeckung der Anbieter, die du kündigen willst.
-
-**Zählt in der Schweiz das Datum des Poststempels?**
-Grundsätzlich nein. Die Kündigung muss bis zum Ablauf der Frist beim Anbieter eintreffen, sofern der Vertrag nichts anderes vorsieht. Bei der Krankenkasse ist das Eingangsdatum ausdrücklich massgebend.
-
-**Reicht eine E-Mail?**
-Das hängt von Vertrag und AGB ab. Bei vereinbarter Schriftform ist eine eigenhändig unterschriebene Kündigung am sichersten, sofern der Anbieter nichts anderes erlaubt (Activ Fitness akzeptiert E-Mail ausdrücklich).
-
-**Was, wenn der Anbieter meinen Brief nicht akzeptiert?**
-Nutze zusätzlich den vom Anbieter genannten Kanal, dokumentiere beides und verlange eine Bestätigung. Bei Streit kannst du Ombudscom einschalten.
-
-**Kann ich bei einer Preiserhöhung kündigen?**
-Ein generelles gesetzliches Recht gibt es nicht. Oft sehen die AGB ein Sonderkündigungsrecht mit kurzer Frist vor. Reagiere sofort.
-
-**Habe ich ein Widerrufsrecht?**
-Nur bei bestimmten Vertragsschlüssen (Haustür, Telefon, öffentliche Strasse u. Ä.) während 14 Tagen und über CHF 100, nicht bei Versicherungen. Rein online abgeschlossene Verträge sind nicht erfasst.
-
-## Quellen (abgerufen am 1. November 2026)
-
-- Swisscom Hilfe: https://www.swisscom.ch/de/privatkunden/hilfe/daten-und-rechnungen/anschluss-kuendigen-pausieren.html
-- Moneyland, Fristen und Mindestdauer (15.1.2026): https://www.moneyland.ch/de/handy-abo-kuendigungsfrist-mindestvertragsdauer
-- Moneyland, vorzeitige Kündigung (23.2.2026): https://www.moneyland.ch/de/vorzeitige-kuendigung-telekom-vertrag-schweiz
-- Sunrise Factsheets: https://www.sunrise.ch/content/dam/sunrise/residential/hilfe/sonstigehilfe/deutsch/Factsheet-Sunrise-We-Home-M-Plus-DE.pdf und https://a.storyblok.com/f/113473/x/a061b20890/231201_sunrise-up-connect-l_de.pdf
-- SRF Espresso zu Sunrise: https://www.srf.ch/sendungen/kassensturz-espresso/rechtsfragen/sonstiges-recht/rechtsfrage-darf-sunrise-meine-schriftliche-kuendigung-ablehnen
-- Netzwoche zur SKS-Kritik: https://www.netzwoche.ch/news/2018-05-04/sunrise-untersagt-schriftliche-kuendigungen
-- SRF zu Salt und Widerrufsrecht: https://www.srf.ch/news/schweiz/aerger-mit-mobilfunkanbieterin-salt-winkt-bei-widerrufsrecht-ab
-- Yallo Factsheet: https://www.yallo.ch/assets/other/factsheet_yallo_home_max_cable_de.pdf
-- Swisscom/Wingo, Besondere Bedingungen Mobilfunk (8/2025): https://www.wingo.ch/sites/default/files/downloads/BB-Mobile-D%2C-27.8.2025.pdf
-- Activ Fitness AGB: https://www.activfitness.ch/agb/ · FAQ: https://www.activfitness.ch/faq/faq-ordentliche-kuendigung/ · Ticino: https://www.activfitness.ch/app/uploads/2026/04/CG_AFTI_SA_DE.pdf
-- PureGym AGB: https://www.puregym.swiss/terms/
-- Update Fitness Vertragsbestimmungen: https://www.update-fitness.ch/vertragsbestimmungen/
-- SBB GA-AGB (Dez. 2024): https://www.sbb.ch/content/dam/internet/sbb/downloads/de/billette-angebote/abos/AGB-GA.pdf · Halbtax: https://www.sbb.ch/de/support/meine-abos/halbtax-kuendigen.html
-- Comparis KVG: https://www.comparis.ch/krankenkassen/wechsel/tipps/krankenkasse-kuendigen-termin · Zusatz: https://www.comparis.ch/krankenkassen/system/zusatzversicherung-kuendigen
-- Helsana: https://www.helsana.ch/content/helsana/de/private/services/versicherung/kuendigen.html
-- Südostschweiz (Kassenwechsel 2026): https://www.suedostschweiz.ch/panorama/krankenkasse-wechseln-was-ihr-kuendigen-muesst-und-was-ihr-behalten-koennt-2205867
-- Vereinbarte Schriftform als Gültigkeitsvoraussetzung (Art. 16 OR analog, arbeitsrechtlicher Beitrag): https://www.swissmem.ch/de/wissen/personalwesen/arbeitsrecht/moegliche-aufhebung-von-formvorschriften-bei-einer-kuendigung.html
-- Kein gesetzliches Widerrufsrecht bei Online-Verträgen (SJZ 122/2026): https://cms.law/de/media/local/cms-vep/files/publications/die-bedeutung-des-deutschen-widerrufsrechts-fuer-schweizer-unternehmen-insbesondere-im-e-commerce
-
-## Haftungsausschluss
-
-Die Angaben wurden nach bestem Wissen aus öffentlich zugänglichen Quellen zusammengestellt, ohne Gewähr auf Vollständigkeit, Richtigkeit und Aktualität. Sie ersetzen keine Rechtsberatung. Es gelten ausschliesslich die Bedingungen deines Vertrags.
+Open dataset of notice periods, minimum terms, accepted cancellation channels and postal cancellation addresses for 139 Swiss providers in 14 sectors (telecom, health insurance, insurance, public transport, fitness, banks, utilities, media, charities and more). Each row links to the provider page it was checked against and gives the check date. Notice periods are given in German, French and Italian. Published by AboQuit.ch, Kreuzlingen, Switzerland, under CC BY 4.0. Data as of 7 December 2026.

@@ -1,0 +1,162 @@
+{
+  "profile": "tabular-data-package",
+  "name": "schweizer-kuendigungsfristen",
+  "title": "Schweizer Kündigungsfristen-Verzeichnis",
+  "description": "Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von 139 Schweizer Anbietern in 14 Branchen, jeweils mit Quelle beim Anbieter und Prüfdatum. Stand: 7. Dezember 2026.",
+  "homepage": "https://www.aboquit.ch/verzeichnis/",
+  "version": "2026.12.07",
+  "created": "2026-12-07T12:00:00Z",
+  "keywords": [
+    "Kündigungsfristen",
+    "Kündigung",
+    "Schweiz",
+    "Switzerland",
+    "Abo",
+    "Krankenkasse",
+    "Telekom",
+    "Konsumenten",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "AboQuit.ch",
+      "path": "https://www.aboquit.ch/",
+      "email": "info@aboquit.ch",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Websites und AGB der Anbieter (siehe Spalte quelle)"
+    }
+  ],
+  "resources": [
+    {
+      "name": "kuendigungsfristen",
+      "path": "kuendigungsfristen.csv",
+      "profile": "tabular-data-resource",
+      "title": "Kündigungsfristen pro Anbieter",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "anbieter",
+            "type": "string",
+            "description": "Name des Anbieters",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kategorie",
+            "type": "string",
+            "description": "Branche",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "frist_kurz",
+            "type": "string",
+            "description": "Kündigungsfrist in Kurzform, z. B. «60 Tage»; leer, wenn sie sich nicht kurz sagen lässt"
+          },
+          {
+            "name": "kuendigungsfrist",
+            "type": "string",
+            "description": "Frist und Termin im Wortlaut, Deutsch",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kuendigungsfrist_fr",
+            "type": "string",
+            "description": "Frist und Termin im Wortlaut, Französisch",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "kuendigungsfrist_it",
+            "type": "string",
+            "description": "Frist und Termin im Wortlaut, Italienisch",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "mindestlaufzeit",
+            "type": "string",
+            "description": "Mindestlaufzeit, falls der Anbieter eine nennt"
+          },
+          {
+            "name": "kuendigung_per_brief",
+            "type": "string",
+            "description": "ja: Kündigung per Brief möglich; nein: der Anbieter verlangt einen anderen Weg; keine Kündigung nötig: der Vertrag läuft von selbst aus",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "ja",
+                "nein",
+                "keine Kündigung nötig"
+              ]
+            }
+          },
+          {
+            "name": "besonderheiten",
+            "type": "string",
+            "description": "Weitere Regeln des Anbieters, getrennt durch « | »"
+          },
+          {
+            "name": "kuendigungsadresse",
+            "type": "string",
+            "description": "Postadresse für die Kündigung"
+          },
+          {
+            "name": "quelle",
+            "type": "string",
+            "description": "Seite des Anbieters, auf der die Angaben geprüft wurden",
+            "format": "uri"
+          },
+          {
+            "name": "geprueft_am",
+            "type": "date",
+            "description": "Datum der Prüfung",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "aboquit_seite",
+            "type": "string",
+            "description": "Seite des Anbieters auf aboquit.ch",
+            "format": "uri",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "anbieter"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
