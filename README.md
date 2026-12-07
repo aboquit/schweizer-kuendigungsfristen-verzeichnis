@@ -6,7 +6,6 @@ Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsa
 - **Stand:** 7. Dezember 2026
 - **Lizenz:** [CC BY 4.0](LICENSE), frei nutzbar mit Quellenangabe
 - **Online durchsuchbar:** [aboquit.ch/verzeichnis](https://www.aboquit.ch/verzeichnis/)
-- **Projektseite:** [aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis](https://aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis/)
 
 ## Dateien
 
