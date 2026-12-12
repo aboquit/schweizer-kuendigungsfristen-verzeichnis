@@ -2,15 +2,15 @@ cff-version: 1.2.0
 message: "Wenn Sie diese Daten verwenden, nennen Sie bitte die Quelle so. If you use this dataset, please cite it as below."
 type: dataset
 title: "Schweizer Kündigungsfristen-Verzeichnis"
-abstract: "Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von 139 Schweizer Anbietern in 14 Branchen, jeweils mit Quelle beim Anbieter und Prüfdatum."
+abstract: "Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von 152 Schweizer Anbietern in 14 Branchen, jeweils mit Quelle beim Anbieter und Prüfdatum."
 authors:
   - name: "AboQuit.ch"
     website: "https://www.aboquit.ch/"
     email: "info@aboquit.ch"
     city: "Kreuzlingen"
     country: "CH"
-version: "2026.12.07"
-date-released: "2026-12-07"
+version: "2026.12.12"
+date-released: "2026-12-12"
 license: CC-BY-4.0
 url: "https://www.aboquit.ch/verzeichnis/"
 repository: "https://github.com/aboquit/schweizer-kuendigungsfristen-verzeichnis"
