@@ -1,9 +1,9 @@
 # Schweizer Kündigungsfristen-Verzeichnis (offene Daten)
 
-Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von **139 Schweizer Anbietern** in 14 Branchen. Jede Angabe ist auf der Website oder in den AGB des Anbieters geprüft und mit Link zur Quelle und Prüfdatum versehen.
+Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von **152 Schweizer Anbietern** in 14 Branchen. Jede Angabe ist auf der Website oder in den AGB des Anbieters geprüft und mit Link zur Quelle und Prüfdatum versehen.
 
 - **Herausgeber:** [AboQuit.ch](https://www.aboquit.ch/), Kreuzlingen
-- **Stand:** 7. Dezember 2026
+- **Stand:** 12. Dezember 2026
 - **Lizenz:** [CC BY 4.0](LICENSE), frei nutzbar mit Quellenangabe
 - **Online durchsuchbar:** [aboquit.ch/verzeichnis](https://www.aboquit.ch/verzeichnis/)
 - **Projektseite:** [aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis](https://aboquit.github.io/schweizer-kuendigungsfristen-verzeichnis/)
@@ -56,7 +56,7 @@ Direkter Download der CSV: https://raw.githubusercontent.com/aboquit/schweizer-k
 | [PureGym](https://www.aboquit.ch/anbieter/puregym/) | Fitness | 10 Tage | nein, anderer Weg |
 | [Beobachter](https://www.aboquit.ch/anbieter/beobachter/) | Medien & Zeitschriften | Auf Laufzeitende | ja |
 
-Alle 139 Anbieter stehen in der CSV-Datei. 12 von ihnen nehmen keine Kündigung per Brief an, bei 3 ist keine Kündigung nötig.
+Alle 152 Anbieter stehen in der CSV-Datei. 12 von ihnen nehmen keine Kündigung per Brief an, bei 3 ist keine Kündigung nötig.
 
 ## Anbieter pro Branche
 
@@ -69,7 +69,7 @@ Alle 139 Anbieter stehen in der CSV-Datei. 12 von ihnen nehmen keine Kündigung 
 | Telekom & Internet | 13 |
 | Streaming, TV & Digital | 5 |
 | Medien & Zeitschriften | 10 |
-| Banken | 12 |
+| Banken | 25 |
 | Strom, Gas & Wasser | 13 |
 | Kreditkarten | 5 |
 | Spenden & Hilfswerke | 18 |
@@ -120,4 +120,4 @@ Quelle: <a href="https://www.aboquit.ch/verzeichnis/">AboQuit.ch – Schweizer K
 
 ## English summary
 
-Open dataset of notice periods, minimum terms, accepted cancellation channels and postal cancellation addresses for 139 Swiss providers in 14 sectors (telecom, health insurance, insurance, public transport, fitness, banks, utilities, media, charities and more). Each row links to the provider page it was checked against and gives the check date. Notice periods are given in German, French and Italian. Published by AboQuit.ch, Kreuzlingen, Switzerland, under CC BY 4.0. Data as of 7 December 2026.
+Open dataset of notice periods, minimum terms, accepted cancellation channels and postal cancellation addresses for 152 Swiss providers in 14 sectors (telecom, health insurance, insurance, public transport, fitness, banks, utilities, media, charities and more). Each row links to the provider page it was checked against and gives the check date. Notice periods are given in German, French and Italian. Published by AboQuit.ch, Kreuzlingen, Switzerland, under CC BY 4.0. Data as of 12 December 2026.

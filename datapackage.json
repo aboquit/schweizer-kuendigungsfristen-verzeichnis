@@ -2,10 +2,10 @@
   "profile": "tabular-data-package",
   "name": "schweizer-kuendigungsfristen",
   "title": "Schweizer Kündigungsfristen-Verzeichnis",
-  "description": "Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von 139 Schweizer Anbietern in 14 Branchen, jeweils mit Quelle beim Anbieter und Prüfdatum. Stand: 7. Dezember 2026.",
+  "description": "Kündigungsfristen, Mindestlaufzeiten, erlaubte Kündigungswege und Kündigungsadressen von 152 Schweizer Anbietern in 14 Branchen, jeweils mit Quelle beim Anbieter und Prüfdatum. Stand: 12. Dezember 2026.",
   "homepage": "https://www.aboquit.ch/verzeichnis/",
-  "version": "2026.12.07",
-  "created": "2026-12-07T12:00:00Z",
+  "version": "2026.12.12",
+  "created": "2026-12-12T12:00:00Z",
   "keywords": [
     "Kündigungsfristen",
     "Kündigung",
